@@ -1,0 +1,255 @@
+{
+  "research_brief": {
+    "version": "1.0",
+    "topic": "SCHEMA TEST",
+    "research_date": "2026-12-14",
+    "landscape": {
+      "existing_content": [
+        {
+          "title": "SCHEMA TEST1",
+          "source": "https://example.org/1",
+          "angle": "SCHEMA TEST",
+          "what_it_covers": "SCHEMA TEST"
+        },
+        {
+          "title": "SCHEMA TEST2",
+          "source": "https://example.org/2",
+          "angle": "SCHEMA TEST",
+          "what_it_covers": "SCHEMA TEST"
+        },
+        {
+          "title": "SCHEMA TEST3",
+          "source": "https://example.org/3",
+          "angle": "SCHEMA TEST",
+          "what_it_covers": "SCHEMA TEST"
+        }
+      ],
+      "saturated_angles": [],
+      "underserved_gaps": [
+        "SCHEMA TEST"
+      ]
+    },
+    "data_points": [
+      {
+        "claim": "SCHEMA TEST1",
+        "source_url": "https://example.org/1",
+        "credibility": "primary_source"
+      },
+      {
+        "claim": "SCHEMA TEST2",
+        "source_url": "https://example.org/2",
+        "credibility": "primary_source"
+      },
+      {
+        "claim": "SCHEMA TEST3",
+        "source_url": "https://example.org/3",
+        "credibility": "primary_source"
+      }
+    ],
+    "audience_insights": {
+      "common_questions": [
+        "A",
+        "B",
+        "C"
+      ],
+      "misconceptions": [],
+      "knowledge_level": "SCHEMA TEST"
+    },
+    "angles_discovered": [
+      {
+        "name": "SCHEMA TEST1",
+        "hook": "SCHEMA TEST",
+        "type": "evergreen",
+        "why_now": "SCHEMA TEST"
+      },
+      {
+        "name": "SCHEMA TEST2",
+        "hook": "SCHEMA TEST",
+        "type": "evergreen",
+        "why_now": "SCHEMA TEST"
+      },
+      {
+        "name": "SCHEMA TEST3",
+        "hook": "SCHEMA TEST",
+        "type": "evergreen",
+        "why_now": "SCHEMA TEST"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://example.org/1",
+        "title": "SCHEMA TEST1",
+        "used_for": "SCHEMA TEST"
+      },
+      {
+        "url": "https://example.org/2",
+        "title": "SCHEMA TEST2",
+        "used_for": "SCHEMA TEST"
+      },
+      {
+        "url": "https://example.org/3",
+        "title": "SCHEMA TEST3",
+        "used_for": "SCHEMA TEST"
+      },
+      {
+        "url": "https://example.org/4",
+        "title": "SCHEMA TEST4",
+        "used_for": "SCHEMA TEST"
+      },
+      {
+        "url": "https://example.org/5",
+        "title": "SCHEMA TEST5",
+        "used_for": "SCHEMA TEST"
+      }
+    ]
+  },
+  "proposal_packet": {
+    "version": "1.0",
+    "concept_options": [
+      {
+        "id": "C1",
+        "title": "SCHEMA TEST1",
+        "hook": "SCHEMA TEST",
+        "narrative_structure": "story",
+        "visual_approach": "SCHEMA TEST",
+        "target_duration_seconds": 90,
+        "why_this_works": "SCHEMA TEST"
+      },
+      {
+        "id": "C2",
+        "title": "SCHEMA TEST2",
+        "hook": "SCHEMA TEST",
+        "narrative_structure": "story",
+        "visual_approach": "SCHEMA TEST",
+        "target_duration_seconds": 90,
+        "why_this_works": "SCHEMA TEST"
+      },
+      {
+        "id": "C3",
+        "title": "SCHEMA TEST3",
+        "hook": "SCHEMA TEST",
+        "narrative_structure": "story",
+        "visual_approach": "SCHEMA TEST",
+        "target_duration_seconds": 90,
+        "why_this_works": "SCHEMA TEST"
+      }
+    ],
+    "selected_concept": {
+      "concept_id": "C1",
+      "rationale": "SCHEMA TEST"
+    },
+    "production_plan": {
+      "pipeline": "animated-explainer",
+      "render_runtime": "hyperframes",
+      "stages": [
+        {
+          "stage": "assets",
+          "tools": [
+            {
+              "tool_name": "GenMax",
+              "role": "manual",
+              "available": true
+            }
+          ],
+          "approach": "SCHEMA TEST"
+        }
+      ]
+    },
+    "cost_estimate": {
+      "total_estimated_usd": 0,
+      "line_items": [],
+      "budget_verdict": "within_budget"
+    },
+    "approval": {
+      "status": "pending"
+    }
+  },
+  "brief": {
+    "version": "1.0",
+    "title": "SCHEMA TEST",
+    "hook": "SCHEMA TEST",
+    "key_points": [
+      "SCHEMA TEST"
+    ],
+    "tone": "SCHEMA TEST",
+    "style": "SCHEMA TEST",
+    "target_platform": "youtube",
+    "target_duration_seconds": 90
+  },
+  "script": {
+    "version": "1.0",
+    "title": "SCHEMA TEST",
+    "total_duration_seconds": 90,
+    "sections": [
+      {
+        "id": "S1",
+        "text": "SCHEMA TEST",
+        "start_seconds": 0,
+        "end_seconds": 90
+      }
+    ]
+  },
+  "scene_plan": {
+    "version": "1.0",
+    "scenes": [
+      {
+        "id": "S1",
+        "type": "broll",
+        "description": "SCHEMA TEST",
+        "start_seconds": 0,
+        "end_seconds": 90
+      }
+    ]
+  },
+  "asset_manifest": {
+    "version": "1.0",
+    "assets": [
+      {
+        "id": "A1",
+        "type": "video",
+        "path": "inbox/stock/A1.mov",
+        "source_tool": "manual",
+        "scene_id": "S1"
+      }
+    ]
+  },
+  "edit_decisions": {
+    "version": "1.0",
+    "render_runtime": "hyperframes",
+    "cuts": [
+      {
+        "id": "Q1",
+        "source": "A1",
+        "in_seconds": 1.2,
+        "out_seconds": 5.2
+      },
+      {
+        "id": "Q2",
+        "source": "A1",
+        "in_seconds": 2,
+        "out_seconds": 5.5
+      }
+    ]
+  },
+  "render_report": {
+    "version": "1.0",
+    "outputs": [
+      {
+        "path": "renders/final.mp4",
+        "format": "mp4",
+        "resolution": "1920x1080",
+        "duration_seconds": 90
+      }
+    ]
+  },
+  "publish_log": {
+    "version": "1.0",
+    "entries": [
+      {
+        "platform": "youtube",
+        "status": "pending_review",
+        "timestamp": "2026-12-14T00:00:00Z"
+      }
+    ]
+  }
+}

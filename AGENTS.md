@@ -1,0 +1,12 @@
+# main-pipeline
+
+- Trước khi đưa đường dẫn mở HyperFrames desktop, Codex tự chạy `python pipeline.py hf-project <id> --scope <scope> --folder <tên-thư-mục>` cho đúng từng bản dựng, kể cả bản nháp nguyên tập và đồ họa W. Dùng đường dẫn lệnh in ra, đối chiếu thời lượng thực với timeline. Nếu thiếu cấu hình, xử lý tại chỗ trước khi giao. Không dùng riêng preview trình duyệt làm bằng chứng mở được trên desktop. Xem docs/controls.md mục 5.
+
+- Tranh JP dùng `image_generation.jp` trong orchestrator/config.json. Ưu tiên instant khi công cụ hỗ trợ, tạo liên tục và tiếp tục từ mã còn thiếu. Không kiểm chất lượng từng tranh hay dừng giữa lô để duyệt. Chủ kênh tự kiểm sau theo docs/controls.md.
+
+- Ưu tiên docs/controls.md cho phiên bản 3. Dùng đúng --scope và đọc delivery từ next. OM chỉ quản lý schema, lịch sử và thứ tự. JP/D dùng HyperFrames viết tay, W dựng project UHD bằng CapCut CLI theo docs/capcut.md, HyperFrames chỉ dùng cho đồ họa khi cần. Sau checkpoint edit chạy capcut-project đúng --scope, đọc next, giao draft cho chủ kênh tự xuất bằng CapCut Desktop. Không tự render W. FFmpeg và ffprobe phục vụ kiểm tra. Không chuyển cuts tự động qua HyperFramesCompose. Media W theo contract.json ở D hoặc UNC. Chỉ khi người dùng giao sản xuất W/D mới dùng pipeline.py discover với CloakBrowser theo từng cảnh, kể cả vòng khảo sát W trước start. Không tự tải, đăng nhập, mua hay vượt chặn. Chỉ giao một download.csv chứa link đã chọn ở bước export. Không mở tập mới chỉ vì sửa hạ tầng.
+
+- Codex điều phối. Đọc README.md, orchestrator/MASTER.md và orchestrator/config.json. Giao tiếp tiếng Việt. Mặc định hệ thống đang trong giai đoạn chuẩn bị. Chỉ bắt đầu tập khi người dùng ra lệnh làm tập đó. Mở START.html hoặc hỏi về pipeline không phải lệnh sản xuất.
+- Chạy `python pipeline.py status` và `python pipeline.py next <id>` trước khi làm tiếp. Dùng một thư mục projects/<id> duy nhất, kể cả khi gọi OpenMontage. Không sửa kho OpenMontage. Không tự đăng, tải stock, tạo TTS ngoài, gửi tài sản hoặc phát sinh chi phí ngoài phạm vi cho phép. Bảo vệ .env, không in khóa.
+- Chỉ người dùng làm GenMax và tải tư liệu. Xem docs/handoff.md. Chỉ nhóm D dùng Lemo. HyperFrames dựng JP/D, CapCut CLI dựng W, xem docs/edit.md. Dữ liệu tham khảo nằm trong research/benchmark.md. Các tham số ngôn ngữ và số lượng mặc định trong cấu hình có thể điều chỉnh khi người dùng chốt.
+- Mọi thử nghiệm cơ chế dùng thư mục tạm. Không dùng dữ liệu giả trong tập thật. Đọc lại file trước khi chỉnh và giữ những thay đổi của người dùng.

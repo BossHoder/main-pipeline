@@ -1,0 +1,23 @@
+{
+  "openmontage": "../OpenMontage",
+  "wildlife_root": "D:/main-pipeline",
+  "reserve_percent": 15,
+  "stock_providers": ["envato","storyblocks","artgrid"],
+  "runtime": {"jp":"hyperframes","d":"hyperframes","w":"capcut-cli"},
+  "fps": {"jp":"30","d":"30","w":"30"},
+  "working_gb": {"jp":37,"d":85,"w":620},
+  "image_generation": {
+    "jp": {
+      "effort": "instant",
+      "mode": "continuous",
+      "review_each_image": false,
+      "quality_reviewer": "owner",
+      "resume_missing_only": true
+    }
+  },
+  "profiles": {
+    "jp": {"label":"Manga Nhật · ảnh tĩnh", "count":5, "minutes":[20,25], "language":"ja", "size":[1920,1080], "pipeline":"animated-explainer", "stock":false, "lemo":false},
+    "w": {"label":"Wildlife · 4K", "count":2, "minutes":[90,120], "language":"en", "size":[3840,2160], "pipeline":"documentary-montage", "stock":true, "lemo":false},
+    "d": {"label":"Tài liệu động vật · 2D", "count":3, "minutes":[15,20], "language":"en", "size":[1920,1080], "pipeline":"hybrid", "stock":true, "lemo":true}
+  }
+}

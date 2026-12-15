@@ -1,0 +1,71 @@
+{
+  "scale": {
+    "title": "Từ quy mô đến chi tiết",
+    "sample": ["hunt", 0, 16],
+    "picture": "Nếu câu hỏi là bao nhiêu, cho thấy toàn cảnh trước. Hạ tầm nhìn đến đàn, rồi chọn cá thể đang thực hiện hành vi cần giải thích. Nếu đã biết địa điểm, vào thẳng dấu hiệu.",
+    "sound": "Nêu quy mô khi khung còn rộng. Khi vào cận, chuyển lời sang nguyên nhân khó thấy. Giữ nền qua điểm cắt.",
+    "w": "Tìm ba cỡ cảnh cùng sinh cảnh. Khi không xác nhận cùng đàn, dùng lời về quần thể và tránh nối động tác.",
+    "d": "Cho thấy hành vi trước khi thêm số liệu có nguồn. Chỉ mở sơ đồ nếu hình chưa giải thích được.",
+    "review": "Tắt tiếng. Người xem có biết cần nhìn cá thể nào và nó đang làm gì?"
+  },
+  "distance": {
+    "title": "Làm rõ khoảng cách trước khi tăng căng thẳng",
+    "sample": ["chase", 123, 139],
+    "picture": "Cận dấu hiệu ở hai phía, rồi giữ khung chung đủ để thấy khoảng trống giữa chúng. Trở lại chi tiết quyết định hành động tiếp theo.",
+    "sound": "Dùng lời cho điều kiện làm tình huống thay đổi. Để một khoảng nghỉ trước kết quả. Duy trì nền nhỏ thay vì chèn tiếng nhấn ở mỗi cận.",
+    "w": "Ưu tiên cú máy liên tục thấy cả hai. Thiếu bằng chứng cùng sự kiện thì chuyển sang tập tính chung, bỏ cú cắt giả phản ứng.",
+    "d": "Chỉ minh họa tương quan có căn cứ. Không suy ra số mét từ hai góc máy riêng.",
+    "review": "Dừng trước hành động. Có chỉ được hai vị trí, hướng đi và điều gì đang bị đe dọa?"
+  },
+  "pursuit": {
+    "title": "Tăng nhịp khi đường chạy đã rõ",
+    "sample": ["chase", 171, 187],
+    "picture": "Giữ chuyển động qua vật mốc. Cắt khi lộ vật cản, đổi hướng hoặc thấy lối thoát. Nếu hướng chạy đảo trên màn hình, dùng góc chung để định vị lại.",
+    "sound": "Thử ngưng lời và tăng mật độ nhịp nhạc trước khi thêm cut. Bảo toàn tiếng hành động đã kiểm. Không sao chép mức âm của bản mẫu.",
+    "w": "Giữ góc rộng nếu chỉ có một đường chạy đáng tin. Dùng bản nhạc có diễn biến phù hợp hoặc ghi điểm chỉnh nhạc thủ công.",
+    "d": "Để hành động chạy trọn lần đầu. Nếu cần xem lại, báo rõ phát lại và tách phần giải thích ra sau.",
+    "review": "Tắt nhạc vẫn theo được hướng và kết quả? Bật lại có nghe rõ tín hiệu quan trọng?"
+  },
+  "release": {
+    "title": "Cho khán giả thấy kết quả trước lời kết",
+    "sample": ["chase", 221, 237],
+    "picture": "Giữ điểm vượt chướng ngại rồi cho thấy trạng thái sau đó. Đừng chuyển chương khi người xem còn tìm chủ thể trong khung.",
+    "sound": "Thử rút nhạc ở kết quả, giữ tiếng nền và chờ một nhịp mới nói. Bỏ câu kết nếu chỉ đọc lại hình.",
+    "w": "Giữ nền riêng qua mối nối. Nếu mất dấu cá thể, kết ở điều quan sát được và để ngỏ kết cục.",
+    "d": "Sau kết quả, chỉ thêm một câu nêu giới hạn của bằng chứng nếu cần.",
+    "review": "Che lời kết. Hình có thực sự chứng minh kết cục mà lời sắp khẳng định?"
+  },
+  "angle": {
+    "title": "Đổi góc để giải thích cơ chế",
+    "sample": ["sea", 87, 103],
+    "picture": "Bắt đầu ở tầm hành động. Khi bọt nước hoặc vật cản che quan hệ, chuyển lên góc cao giữ cùng mốc bờ để lộ đội hình và hướng di chuyển.",
+    "sound": "Nêu cơ chế khi dấu hiệu xuất hiện. Chừa khoảng cho tiếng nước và nhạc ở góc rộng, rồi mới nói hệ quả.",
+    "w": "Tìm góc thấy cả đường bờ và chủ thể. Thiếu góc xác nhận thì giữ hành vi nhìn thấy, tránh khẳng định đội hình.",
+    "d": "Nếu thiếu góc nhìn, minh họa một quan hệ có nguồn rồi trở lại cảnh quan sát. Tách nhãn mô phỏng khỏi chú thích footage.",
+    "review": "Góc sau làm rõ quan hệ nào mà góc trước không cho thấy?"
+  },
+  "region": {
+    "title": "Đổi vùng qua một mốc địa hình",
+    "sample": ["forest", 2748, 2764],
+    "picture": "Khép cảnh cũ bằng dấu hiệu của nơi ấy. Dùng bản đồ khi cần định vị, rồi nối đường sông hoặc bờ sang địa hình thật. Cùng nơi chỉ đổi loài thì bỏ bản đồ.",
+    "sound": "Kết lời trước mốc. Cho nền cũ rút ra, để nhạc nối qua bản đồ rồi mở nền đúng vùng mới. Đừng kéo tiếng loài cũ sang nơi chưa xác minh.",
+    "w": "Giữ footage gốc dưới lớp bản đồ. Có thể cắt thẳng ở hình tương ứng. Nếu cần hòa cảnh, ghi rõ mốc chỉnh tay và giữ nguyên độ dài chương.",
+    "review": "Người xem xác định được nơi mới, hướng di chuyển và thời điểm lời trở lại?"
+  },
+  "axis": {
+    "title": "Giữ một mốc khi đổi giả thuyết",
+    "sample": ["whale", 12, 28],
+    "picture": "Thiết lập thuyền và mặt nước. Sau cận vật thể, trở lại bố cục cũ với duy nhất khoảng cách hoặc vị trí đã đổi.",
+    "sound": "Căn từ chỉ chuyển động với lúc chủ thể tiến hoặc lùi. Cho nhạc giữ mạch qua các lớp chữ.",
+    "d": "Tái dùng trục và tỷ lệ có căn cứ. Đổi lớp minh họa theo lời, tránh thay nền theo từng từ. Ghi rõ nếu không theo tỷ lệ.",
+    "review": "Bỏ nhãn động. Người xem còn thấy đối tượng di chuyển so với mốc nào?"
+  },
+  "evidence": {
+    "title": "Đưa giải thích trở về chứng cứ",
+    "sample": ["deep", 32, 48],
+    "picture": "Đặt câu hỏi, cho thấy vị trí máy và vùng quan sát trên sơ đồ, chuyển sang tư liệu ghi nhận. Chỉ tóm tắt số lượng sau khi tách rõ dữ liệu với hình minh họa.",
+    "sound": "Ngắt ở câu hỏi. Chờ dấu hiệu hiện rõ rồi mới gọi tên. Hạ nhạc dưới số liệu và đơn vị.",
+    "d": "Liên kết fact_id với nguồn. Đồ họa chỉ giải thích một biến ẩn. Nếu thiếu cảnh xác nhận, dẫn tài liệu và nói rõ giới hạn.",
+    "review": "Người xem chỉ được phần nào do máy quay ghi nhận, phần nào do người dựng minh họa?"
+  }
+}

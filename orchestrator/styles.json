@@ -1,0 +1,119 @@
+{
+  "version": 2,
+  "jp": {
+    "name": "Manga · Bong bóng thoại và đồ họa giải thích",
+    "refs": [
+      "W9P7inkrLmU",
+      "AVsJf1c7t7U"
+    ],
+    "principle": "Ưu tiên bong bóng thoại theo vai. Chỉ chuyển sang đồ họa khi cần thấy quan hệ giữa giờ, tiền hoặc lựa chọn. Tranh sạch chữ, lớp chữ dựng riêng trong HyperFrames.",
+    "local": [
+      "paper",
+      "factory",
+      "house",
+      "office",
+      "sale"
+    ],
+    "recipes": [
+      [
+        "Nhịp tham khảo",
+        "60% thoại trong bóng, 20% giải thích, 10% dải dưới, 10% tranh không lời. Tính theo thời gian, linh hoạt theo cảnh."
+      ],
+      [
+        "Dàn tranh",
+        "Chừa khoảng trống cạnh người nói ngay từ prompt. Ghi vị trí bóng, hướng đuôi và vùng bảo vệ mắt, tay, vật chứng vào phân cảnh."
+      ],
+      [
+        "Thoại",
+        "Ưu tiên Nhật dọc, cột từ phải qua trái. Lộ từng cụm theo GenMax, giữ đúng nghĩa, đuôi về phía vai nói. Câu dài hoặc thiếu chỗ dùng bóng ngang."
+      ],
+      [
+        "Giải thích",
+        "Đặt cùng trục thời gian hoặc cùng đơn vị tiền. Hiện từng bước theo lời, nhấn điểm trùng hay kết quả, rồi về phản ứng. Đối chiếu facts.csv."
+      ],
+      [
+        "Dải dưới và khoảng im",
+        "Chỉ dùng dải cho lời kể hoặc khi không đủ chỗ. Không lặp câu trên hai lớp. Rút thoại để giữ ánh nhìn hoặc vật kết."
+      ]
+    ],
+    "options": [
+      [
+        "Đời sống",
+        "Không gian có người → hành động thường ngày → cùng không gian đã đổi → phản ứng. Để khán giả tự nhận ra thay đổi."
+      ],
+      [
+        "Đối chiếu",
+        "Hai lựa chọn cùng mốc thời gian → mỗi bên một vật chứng → trở lại cùng câu hỏi. Chỉ đặt khung đôi khi so được cùng đơn vị."
+      ],
+      [
+        "Bí mật công việc",
+        "Lộ một chi tiết sớm → giữ lại ý nghĩa → cho thấy hậu quả khi chi tiết biến mất. Không lặp lời dẫn trên cả ô dọc và phụ đề cứng."
+      ]
+    ],
+    "check": "Ở 360 px, tắt tiếng có nhận ra vai, thứ tự đọc và nguyên nhân xung đột không? Kiểm số, đơn vị, vị trí đuôi và thời gian đọc.",
+    "flag": "Kiểm tra khả năng đọc và sự thay đổi có ý nghĩa giữa các tranh.",
+    "version": 3
+  },
+  "w": {
+    "version": "2.1",
+    "name": "4K · Hành trình qua sinh cảnh",
+    "refs": [
+      "i94Sd25s7gE",
+      "IuGcj8ZS5Hw",
+      "el4CQj-TCbA",
+      "0ilC6ccFmgw",
+      "D2OtEbuzx9M"
+    ],
+    "principle": "Dùng nhịp Wild Meridian để định vị, chuyển sang cách theo hành vi của BBC khi đã rõ mục tiêu. Không nối hai cá thể khác nhau thành cùng sự kiện.",
+    "local": ["river","forest","chase","hunt","sea"],
+    "recipes": [
+      ["Địa hình", "Khi cần thấy quy mô, đi từ toàn cảnh đến cá thể. Cắt thẳng theo mốc địa hình. Nếu cần hòa cảnh khi đổi thời gian, ghi mốc chỉnh tay trên Desktop."],
+      ["Đổi vùng", "Thử ngừng lời 3–5 giây trước mốc, bản đồ khoảng 6 giây, để cảnh mới tự kể thêm 6–12 giây. Giữ âm nền đúng nơi."],
+      ["Hành vi", "Cận dấu hiệu → khung chung → đường đi → kết quả. Chỉ đổi góc khi thêm thông tin. Thử tăng nhịp nhạc trước khi cắt dồn, rút nhạc để thấy kết quả trước lời kết."]
+    ],
+    "options": [
+      [
+        "Theo mùa",
+        "Mốc môi trường trước → biến đổi → phản ứng của loài → quay về mốc cũ. Chỉ nối mùa khi biết thời gian và nơi quay."
+      ],
+      [
+        "Theo không gian",
+        "Toàn địa hình → dấu hiệu nhỏ → chủ thể → góc cho thấy quan hệ → mở lại không gian. Chuyển chương theo đường đi thật."
+      ]
+    ],
+    "check": "Nếu bỏ lời bình, có thấy vị trí tương đối và kết quả không? Hai clip có thật sự cùng sự kiện không?",
+    "flag": "Xem lại các đoạn cắt dồn, giữ trọn hành vi và kiểm tra liên tục không gian."
+  },
+  "d": {
+    "version": "2.1",
+    "name": "Tài liệu 2D · Quan sát và giải thích",
+    "refs": [
+      "Tm8PtCTt2j8",
+      "el4CQj-TCbA",
+      "0ilC6ccFmgw"
+    ],
+    "principle": "Đặt câu hỏi bằng cảnh thật hoặc một đại lượng. Dùng lại một góc vẽ có mốc cố định để kiểm từng giả thuyết, trở về bằng chứng.",
+    "local": ["whale","deep"],
+    "recipes": [
+      ["Phối hợp", "Ưu tiên góc thật làm rõ quan hệ. Khi còn biến ẩn, giữ một mốc trên sơ đồ Lemo rồi trở lại footage hoặc tài liệu kiểm chứng. Tách nhãn mô phỏng."],
+      ["Thiên về 2D", "Nếu không thể quay cơ chế, dùng lại sân khấu 2D và thay một yếu tố sau mỗi ý. Thử 2–4 giây mỗi thay đổi, có thể nhiều thay đổi trên một cảnh."],
+      ["Hình và lời", "Căn số, đơn vị, từ nhấn với giọng thật. Dừng chuyển động khi cần đọc. Tách quan sát, minh họa và giả thuyết."]
+    ],
+    "options": [
+      [
+        "Ngoại lệ",
+        "Cho thấy quy luật → trường hợp lệch → giải thích khả dĩ → điều chưa biết. Giấu đáp án trong thời gian ngắn."
+      ],
+      [
+        "Cơ chế",
+        "Cận hành vi → sơ đồ 2D một biến → cảnh quan sát được kết quả. Mỗi mũi tên phải có căn cứ."
+      ],
+      [
+        "So sánh",
+        "Cùng một câu hỏi cho nhiều loài → thước đo nhất quán → kết luận có giới hạn. Đánh dấu tiến trình sau từng trường hợp."
+      ]
+    ],
+    "check": "Người xem có phân biệt được cảnh quan sát, minh họa và giả thuyết? Bỏ đồ họa thì mất thông tin nào?",
+    "flag": "Đối chiếu nhịp hình với lời giải thích và thời gian đọc nhãn."
+  }
+}

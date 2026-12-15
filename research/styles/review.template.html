@@ -1,0 +1,74 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thư viện dựng · 12 phim mẫu</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#112229;color:#f8f4e9;font:16px/1.45 "Segoe UI",sans-serif}main{width:min(1280px,96%);margin:auto;padding:24px 16px}header{border-top:2px solid #f5bf75;display:flex;justify-content:space-between;flex-wrap:wrap;padding:15px 0}a{color:#f5bf75;text-decoration:none}a:hover{text-decoration:underline}h1{font:normal clamp(30px,4vw,52px) Georgia,serif;margin:8px 0 25px}h2{font:500 21px Georgia,serif;margin:0 0 5px}small,footer,.sub{color:#bdd1cd}nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}button{font:inherit;cursor:pointer;border:1px solid #486269;background:#1b333a;color:inherit;border-radius:5px;padding:7px 12px;font-size:14px}button:hover,button:focus-visible{border-color:#f5bf75}button[aria-pressed=true]{background:#fac989;color:#14272e}.stage{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(290px,1fr);gap:20px}video{width:100%;display:block;aspect-ratio:16/9;background:black;border-radius:6px}.facts{display:flex;flex-wrap:wrap;gap:10px 25px;margin:10px 0}.facts b{display:block;font:25px Georgia,serif;color:#ffe1a8}article{padding:18px 20px;background:#f6f3e8;color:#152e35;border-radius:7px}p{margin:10px 0 16px}#cues button{display:flex;gap:12px;text-align:left;border:0;border-top:1px solid #cad1c7;background:none;width:100%;border-radius:0;padding:10px 0}#cues button:hover,#cues button:focus-visible{background:#e4e7db}time{color:#24675a;font-weight:650;font-variant-numeric:tabular-nums}#plot{display:block;width:100%;height:112px;cursor:crosshair;margin-top:8px}footer{border-top:1px solid #41595e;padding-top:14px;margin-top:15px;font-size:14px}.legend{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}.mint{color:#79dbc7}.gold{color:#fac989}#read{font-variant-numeric:tabular-nums;min-height:25px}section{padding:14px 0}#problem{color:#fac989} @media(max-width:800px){.stage{grid-template-columns:1fr}main{padding:15px 6px}article{padding:16px}.facts{gap:10px 18px}}
+</style>
+<main><header><a href="../../START.html">← MAIN PIPELINE</a><span id="total"></span><a href="measures.csv">Bảng đo CSV ↗</a></header>
+<h1>Nhịp dựng trong 12 phim mẫu</h1>
+<nav id="list" aria-label="Chọn phim"></nav>
+<div class="stage">
+<div><video id="v" controls preload="metadata" playsinline></video><div id="problem" role="alert"></div><div class="facts" id="facts"></div><small id="range"></small></div>
+<article><h2 id="name"></h2><div id="by"></div><p id="lesson"></p><div id="cues"></div></article>
+</div>
+<section>
+<div class="legend"><b>Nhịp theo từng 30 giây</b><span class="mint">▮ Tỷ lệ phát hiện giọng</span><span class="gold">━ Số mốc đổi hình</span><small id="scale"></small></div>
+<canvas id="plot" aria-label="Chọn đoạn trên biểu đồ để tua video"></canvas>
+<div id="read"></div><small>Chọn một mốc trong thẻ phim hoặc bấm lên biểu đồ để tua. Nhấn phát để nghe. Vạch trắng là vị trí hiện tại.</small>
+</section>
+<footer>Phân tích tại máy · 6 mẫu hình/giây · Các mốc là ước tính. Phim Wild Meridian đo hòa cảnh, nhóm còn lại đo thay đổi đột ngột. Cử động mạnh có thể tạo mốc giả. Đồ họa nhỏ, đổi ô chữ và cắt gần giống nhau có thể bị bỏ sót. Tỷ lệ giọng tính trên khung 32 ms, không phân biệt vai. LUFS và LRA đo trên bản tải về. Không dùng các số này làm đích xuất bản.
+<p><a href="windows.csv">Chi tiết 30 giây</a>　 <a href="maps.csv">Giọng quanh mốc chương</a>　 <a href="repeats.csv">Khoảng hình gần trùng</a>　 <a href="../../docs/local-style.md">Cách áp dụng</a></p></footer>
+</main>
+<script>
+const data=@@ENTRIES@@;
+const el=id=>document.getElementById(id), v=el('v'),plot=el('plot'),buttons=[];
+let film,peak;
+const time=t=>[Math.floor(t/3600),Math.floor(t%3600/60),Math.floor(t%60)].map(n=>String(n).padStart(2,'0')).join(':');
+el('total').textContent='V2　 /　 12 MP4　 /　 '+time(data.reduce((s,r)=>s+r.seconds,0));
+function jump(t){v.currentTime=t;describe(t)}
+function describe(t){
+ let s=film.segments[Math.min(film.segments.length-1,Math.floor(t/30))];
+ el('read').textContent=time(s.start)+' – '+time(s.stop)+'　·　Giọng '+s.speech_pct+'%　·　'+s.events+' mốc hình　·　Trung vị âm lượng tức thời '+(s.median_momentary_lufs??'—')+' LUFS';
+}
+function draw(){
+ if(!film)return;
+ const d=devicePixelRatio||1,w=plot.clientWidth,h=plot.clientHeight;
+ plot.width=w*d;plot.height=h*d;
+ const ctx=plot.getContext('2d');ctx.scale(d,d);
+ ctx.fillStyle='#1b333a';ctx.fillRect(0,0,w,h);
+ ctx.fillStyle='#4d9688';ctx.beginPath();
+ for(const s of film.segments){
+  let x=w*s.start/film.seconds,r=w*(s.stop-s.start)/film.seconds;
+  ctx.fillRect(x,h,r*.88,-h*s.speech_pct/100);
+  ctx.lineTo(x+r*.5,h-2-(h-4)*s.events/peak);
+ }
+ ctx.strokeStyle='#fac989';ctx.lineWidth=2;ctx.stroke();
+ ctx.fillStyle='#fff';ctx.fillRect(w*v.currentTime/film.seconds,0,2,h);
+}
+function choose(f){
+ film=f;peak=Math.max(1,...f.segments.map(x=>x.events));
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',data[i]===f));
+ el('problem').textContent='';v.pause();v.src=f.url;
+ el('scale').textContent='Đỉnh trục 100% và '+peak+' mốc';
+ el('name').textContent=f.title;el('by').textContent=f.channel+' · '+time(f.seconds)+' · '+f.size;
+ el('lesson').textContent=f.note;el('cues').replaceChildren();
+ for(const [t,title] of f.cues){
+  const b=document.createElement('button'),tm=document.createElement('time');tm.textContent=time(t);
+  b.append(tm,title);b.onclick=()=>jump(t);el('cues').append(b);
+ }
+ el('facts').replaceChildren();
+ for(const [title,n] of [['Trung vị đổi hình',f.median+' s'],['Phát hiện giọng',f.speech_pct+'%'],['Âm lượng',f.lufs+' LUFS'],['Độ động LRA',f.lra+' LU']]){
+  let part=document.createElement('small'),num=document.createElement('b');num.textContent=n;part.append(title,num);el('facts').append(part);
+ }
+ el('range').textContent='50% khoảng giữa các mốc nằm trong '+f.q25+'–'+f.q75+' giây. Trung vị phút đầu '+f.first_60+' giây, thân phim '+f.body+' giây.';
+ draw();describe(0)
+}
+for(const f of data){
+ const b=document.createElement('button');b.textContent=f.group+' · '+f.title;b.onclick=()=>{location.hash=f.id};el('list').append(b);buttons.push(b)
+}
+const handle=()=>choose(data.find(x=>x.id===location.hash.slice(1))||data[0]);
+const offset=e=>Math.max(0,Math.min(1,e.offsetX/plot.clientWidth))*film.seconds;
+plot.onmousemove=e=>describe(offset(e));plot.onclick=e=>jump(offset(e));
+v.ontimeupdate=()=>{draw();if(!plot.matches(':hover'))describe(v.currentTime)};
+v.onerror=()=>el('problem').textContent='Không mở được MP4. Kiểm tra tên file trong thư mục mp4 và mở trang từ ổ đĩa trên máy.';
+window.onresize=draw;window.onhashchange=handle;handle();
+</script></html>
